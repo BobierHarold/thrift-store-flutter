@@ -43,7 +43,7 @@ class ItemsPageState extends State<ItemsPage> {
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF3A0CA3), Color(0xFFF72585)],
+            colors: [Color(0xFF6A0066), Color(0xFF934790)],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),
@@ -213,7 +213,7 @@ class ItemsPageState extends State<ItemsPage> {
                                         child: ElevatedButton(
                                           style: ElevatedButton.styleFrom(
                                             backgroundColor:
-                                            const Color(0xFFF72585),
+                                            const Color(0xFFFF0066),
                                             padding:
                                             const EdgeInsets.symmetric(
                                                 vertical: 10),
@@ -231,7 +231,7 @@ class ItemsPageState extends State<ItemsPage> {
                                           },
                                           child: Text(
                                             'Details',
-                                            style: GoogleFonts.poppins(
+                                            style: GoogleFonts.averiaSansLibre(
                                                 color: Colors.white),
                                           ),
                                         ),
@@ -258,7 +258,7 @@ class ItemsPageState extends State<ItemsPage> {
                   icon: const Icon(Icons.add),
                   label: Text(
                     'Add New',
-                    style: GoogleFonts.poppins(fontWeight: FontWeight.w600),
+                    style: GoogleFonts.averiaSansLibre(fontWeight: FontWeight.w600),
                   ),
                   onPressed: () async {
                     await Navigator.pushNamed(context, '/add');

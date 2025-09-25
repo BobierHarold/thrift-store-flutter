@@ -22,7 +22,7 @@ class _SignUpPageState extends State<SignUpPage> {
   Widget build(BuildContext context) {
     final svc = Provider.of<SupabaseService>(context, listen: false);
     return Scaffold(
-      backgroundColor: Colors.white,
+        backgroundColor: Color(0xFFcdb4db),
       body: SafeArea(
         child: Center(
           child: SingleChildScrollView(
@@ -37,8 +37,8 @@ class _SignUpPageState extends State<SignUpPage> {
                   decoration: const BoxDecoration(
                     gradient: LinearGradient(
                       colors: [
-                        Color(0xFFF72585),
-                        Color(0xFF3A0CA3),
+                        Color(0xFF5a189a),
+                        Color(0xFFc77dff),
                       ],
                       begin: Alignment.centerLeft,
                       end: Alignment.centerRight,
@@ -75,7 +75,7 @@ class _SignUpPageState extends State<SignUpPage> {
                           decoration: InputDecoration(
                             prefixIcon: const Icon(Icons.person, color: Color(0xFF3A0CA3)),
                             labelText: 'Name',
-                            labelStyle: GoogleFonts.montserrat(color: Colors.grey[600]),
+                            labelStyle: GoogleFonts.averiaSerifLibre(color: Colors.grey[600]),
                             filled: true,
                             fillColor: Colors.grey[100],
                             border: OutlineInputBorder(
@@ -125,7 +125,7 @@ class _SignUpPageState extends State<SignUpPage> {
                           height: 50,
                           child: ElevatedButton(
                             style: ElevatedButton.styleFrom(
-                              backgroundColor: const Color(0xFF3A0CA3),
+                              backgroundColor: const Color(0xFF5a189a),
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(12),
                               ),
